@@ -23,6 +23,8 @@ import ContactModal from "./components/ContactModal";
 import StaffAccessModal from "./components/StaffAccessModal";
 import PressReleaseModal from "./components/PressReleaseModal";
 import CDPlayerIntro from "./components/CDPlayerIntro";
+import EquipmentHire from "./components/EquipmentHire";
+import WeddingGuide from "./components/WeddingGuide";
 
 export default function App() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -56,6 +58,8 @@ export default function App() {
       <Shop />
       <DanteEngineering />
       <TubsAudio />
+      <EquipmentHire />
+      <WeddingGuide />
       <Terms />
       <Brands />
       <MixcloudPlayer />

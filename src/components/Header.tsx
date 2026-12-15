@@ -113,6 +113,8 @@ export default function Header({ onContactClick }: HeaderProps) {
           <a href="#about" onClick={(e) => scrollToSection(e, 'about')} className="hover:text-white transition-colors outline-none focus-visible:ring-2 focus-visible:ring-zinc-400 rounded p-1">About</a>
           <a href="#services" onClick={(e) => scrollToSection(e, 'services')} className="hover:text-white transition-colors outline-none focus-visible:ring-2 focus-visible:ring-zinc-400 rounded p-1">Services</a>
           <a href="#shop" onClick={(e) => scrollToSection(e, 'shop')} className="hover:text-white transition-colors outline-none focus-visible:ring-2 focus-visible:ring-zinc-400 rounded p-1">Shop</a>
+          <a href="#event-hire" onClick={(e) => scrollToSection(e, 'event-hire')} className="hover:text-white transition-colors outline-none focus-visible:ring-2 focus-visible:ring-zinc-400 rounded p-1">Event Hire</a>
+          <a href="#wedding-guide" onClick={(e) => scrollToSection(e, 'wedding-guide')} className="hover:text-white transition-colors outline-none focus-visible:ring-2 focus-visible:ring-zinc-400 rounded p-1">Wedding Guide</a>
           
           <button 
             onClick={onContactClick}
@@ -136,6 +138,8 @@ export default function Header({ onContactClick }: HeaderProps) {
             <a href="#about" onClick={(e) => { scrollToSection(e, 'about'); setMobileMenuOpen(false); }} className="hover:text-white transition-colors outline-none focus-visible:ring-2 focus-visible:ring-zinc-400 rounded p-2 w-full text-center">About</a>
             <a href="#services" onClick={(e) => { scrollToSection(e, 'services'); setMobileMenuOpen(false); }} className="hover:text-white transition-colors outline-none focus-visible:ring-2 focus-visible:ring-zinc-400 rounded p-2 w-full text-center">Services</a>
             <a href="#shop" onClick={(e) => { scrollToSection(e, 'shop'); setMobileMenuOpen(false); }} className="hover:text-white transition-colors outline-none focus-visible:ring-2 focus-visible:ring-zinc-400 rounded p-2 w-full text-center">Shop</a>
+            <a href="#event-hire" onClick={(e) => { scrollToSection(e, 'event-hire'); setMobileMenuOpen(false); }} className="hover:text-white transition-colors outline-none focus-visible:ring-2 focus-visible:ring-zinc-400 rounded p-2 w-full text-center">Event Hire</a>
+            <a href="#wedding-guide" onClick={(e) => { scrollToSection(e, 'wedding-guide'); setMobileMenuOpen(false); }} className="hover:text-white transition-colors outline-none focus-visible:ring-2 focus-visible:ring-zinc-400 rounded p-2 w-full text-center">Wedding Guide</a>
             
             <button 
               onClick={() => { onContactClick(); setMobileMenuOpen(false); }}

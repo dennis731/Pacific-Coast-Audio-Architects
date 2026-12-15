@@ -26,7 +26,10 @@ export default function About() {
                 This unparalleled direct UK experience guarantees an authentic, master-level understanding of analogue architecture, ensuring your system is crafted by a true artisan rather than assembled by a networking technician.
               </p>
               <p>
-                Beyond pure hi-fi, Dennis's 40 years of expertise extends into highly complex commercial audio, home automation, and mission-critical operations. He has successfully engineered systems for highly demanding environments, including the New Zealand Police, the Samoan Parliament, and the New Zealand Parliament.
+                Beyond pure hi-fi, Dennis's 40 years of expertise extends into highly complex commercial audio, home automation, and mission-critical operations. Before devoting himself fully to analogue audio, he spent over a decade as a systems engineer — designing, testing, and commissioning complex networked infrastructure where failure wasn't an option. That discipline now shapes every project: signal flows are documented, failure modes are planned for, and every system ships with redundancy built in.
+              </p>
+              <p>
+                He has successfully engineered systems for highly demanding environments, including the New Zealand Police, the Samoan Parliament, and the New Zealand Parliament.
               </p>
             </div>
 
